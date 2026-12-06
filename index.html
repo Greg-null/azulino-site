@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Azulino — European Portuguese vocabulary</title>
-<meta name="description" content="Azulino — learn European Portuguese (pt-PT) vocabulary and everyday phrases with spaced repetition.">
+<title>Azulino — European Portuguese words and verbs</title>
+<meta name="description" content="Azulino: learn European Portuguese (pt-PT) words, everyday phrases and verbs. No subscription, no account, no ads.">
 <style>
   :root { --blue:#1D4ED8; --azure:#3B82F6; --ink:#1c1c1e; --muted:#6b7280; }
   * { box-sizing:border-box; }
@@ -14,8 +14,13 @@
            padding:64px 20px 56px; text-align:center; }
   header h1 { font-size:2.6rem; margin:0 0 6px; letter-spacing:-0.5px; }
   header p { font-size:1.15rem; opacity:.95; margin:0; }
+  .store { display:inline-block; margin-top:22px; padding:11px 22px; border-radius:12px; background:#fff;
+           color:var(--blue); font-weight:600; text-decoration:none; }
   main { max-width:680px; margin:0 auto; padding:40px 20px 64px; }
-  h2 { font-size:1.2rem; margin-top:2rem; }
+  h2 { font-size:1.2rem; margin-top:2.4rem; }
+  .shots { display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; padding:6px 0 14px; margin:20px -20px 0;
+           padding-left:20px; padding-right:20px; }
+  .shots img { flex:0 0 auto; width:240px; height:auto; border-radius:18px; scroll-snap-align:center; }
   .cards { display:flex; gap:16px; flex-wrap:wrap; margin-top:28px; }
   .card { flex:1 1 200px; background:#fff; border:1px solid #e5e7eb; border-radius:14px;
           padding:20px; text-decoration:none; color:var(--ink); transition:.15s; }
@@ -29,15 +34,41 @@
 <body>
 <header>
   <h1>Azulino</h1>
-  <p>European Portuguese (pt‑PT), word by word · Europäisches Portugiesisch lernen</p>
+  <p>European Portuguese (pt‑PT): words and verbs · Europäisches Portugiesisch: Wörter und Verben</p>
+  <a class="store" href="https://apps.apple.com/app/id6775415738">Download on the App Store</a>
 </header>
 <main>
-  <p>Azulino teaches the vocabulary and short phrases you actually need in Portugal —
-     European Portuguese, not Brazilian — with spaced repetition and several practice modes.
-     Built for under 10 minutes a day, fully offline, a one‑time purchase with no ads.</p>
-  <p class="muted">Azulino bringt dir den Wortschatz für den Alltag in Portugal bei: europäisches
-     Portugiesisch, mit verteilter Wiederholung und mehreren Übungsarten. Unter 10 Minuten am Tag,
-     offline, Einmalkauf ohne Werbung.</p>
+  <p>Azulino teaches you the words and phrases you need in Portugal: European Portuguese, not Brazilian.
+     Over 1,900 words and short phrases at A1 and A2 level, plus a verbs tab with a learning path from the
+     Presente to the Particípio. You type the words, take them down from dictation, fill in the blanks and
+     use them in whole sentences. Built for under 10 minutes a day.</p>
+  <p>No subscription, no account, no ads. Azulino works offline, and your progress is saved in your iCloud.</p>
+  <div class="shots">
+    <img src="shots/en-1-home.jpg" width="240" height="521" loading="lazy" alt="The Portuguese of Portugal">
+    <img src="shots/en-2-verbs.jpg" width="240" height="521" loading="lazy" alt="Verbs, step by step">
+    <img src="shots/en-3-typing.jpg" width="240" height="521" loading="lazy" alt="Type it, don't just tap">
+    <img src="shots/en-4-example.jpg" width="240" height="521" loading="lazy" alt="Words in example sentences">
+    <img src="shots/en-5-satz.jpg" width="240" height="521" loading="lazy" alt="Practice whole sentences">
+    <img src="shots/en-6-dictation.jpg" width="240" height="521" loading="lazy" alt="Listen, then type it">
+    <img src="shots/en-7-stats.jpg" width="240" height="521" loading="lazy" alt="See which words have stuck">
+  </div>
+
+  <h2 lang="de">Auf Deutsch</h2>
+  <p lang="de">Azulino bringt dir die Wörter und Wendungen bei, die du in Portugal brauchst: europäisches
+     Portugiesisch, nicht brasilianisches. Über 1.900 Wörter und kurze Sätze auf A1- und A2-Niveau, dazu ein
+     eigener Bereich für Verben mit einem Lernpfad vom Presente bis zum Particípio. Du tippst die Wörter ein,
+     schreibst nach Diktat, füllst Lücken und übst in ganzen Sätzen. Gedacht für unter 10 Minuten am Tag.</p>
+  <p lang="de">Kein Abo, kein Konto, keine Werbung. Azulino funktioniert offline, und dein Fortschritt wird in
+     deiner iCloud gespeichert.</p>
+  <div class="shots" lang="de">
+    <img src="shots/de-1-home.jpg" width="240" height="521" loading="lazy" alt="Portugiesisch wie in Portugal">
+    <img src="shots/de-2-verbs.jpg" width="240" height="521" loading="lazy" alt="Verben Schritt für Schritt">
+    <img src="shots/de-3-typing.jpg" width="240" height="521" loading="lazy" alt="Tippen statt nur antippen">
+    <img src="shots/de-4-example.jpg" width="240" height="521" loading="lazy" alt="Wörter im Beispielsatz">
+    <img src="shots/de-5-satz.jpg" width="240" height="521" loading="lazy" alt="Ganze Sätze üben">
+    <img src="shots/de-6-dictation.jpg" width="240" height="521" loading="lazy" alt="Hören und nachschreiben">
+    <img src="shots/de-7-stats.jpg" width="240" height="521" loading="lazy" alt="Sieh, welche Wörter schon sitzen">
+  </div>
 
   <div class="cards">
     <a class="card" href="privacy.html"><b>Privacy Policy</b><br><span class="muted">Datenschutzerklärung</span></a>
