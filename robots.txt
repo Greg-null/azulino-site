@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://azulino.app/sitemap.xml
